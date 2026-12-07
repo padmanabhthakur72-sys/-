@@ -1,0 +1,4388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padmanabh Thakur | MBA Candidate &amp; Former Co-Founder</title>
+  <meta name="description" content="Executive Portfolio of Padmanabh Thakur — MBA Candidate at Mittal School of Business (LPU), Former Co-Founder & Director at Vitakaze Labs, specializing in Business Strategy, Financial Analysis, and Brand Building." />
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS — EMERALD & WARM IVORY (LIGHT) + MIDNIGHT EMERALD (DARK)
+       ========================================================================== */
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-soft: #F2EFE9;
+      --primary: #064E3B;
+      --primary-hover: #047857;
+      --primary-text: #FFFFFF;
+      --accent: #B45309;
+      --accent-soft: rgba(180, 83, 9, 0.12);
+      --accent-bg: #FEF3C7;
+      --text: #18221F;
+      --text-muted: #4D5D56;
+      --border: #E5E0D5;
+      --nav-bg: rgba(250, 248, 245, 0.86);
+      --glass-bg: rgba(255, 255, 255, 0.78);
+      --shadow-sm: 0 4px 14px -4px rgba(6, 78, 59, 0.06);
+      --shadow-md: 0 14px 32px -10px rgba(6, 78, 59, 0.12);
+      --shadow-lg: 0 24px 52px -12px rgba(6, 78, 59, 0.2);
+      --hero-bg: radial-gradient(circle at 86% 16%, rgba(180, 83, 9, 0.09), transparent 46%),
+                 radial-gradient(circle at 12% 86%, rgba(6, 78, 59, 0.07), transparent 48%);
+      --grid-line: rgba(6, 78, 59, 0.038);
+      --title-grad: linear-gradient(120deg, #064E3B 0%, #047857 48%, #B45309 100%);
+
+      --font-serif: "Playfair Display", Georgia, "Times New Roman", Times, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #071310;
+      --surface: #0E201B;
+      --surface-soft: #142B24;
+      --primary: #34D399;
+      --primary-hover: #10B981;
+      --primary-text: #042017;
+      --accent: #F59E0B;
+      --accent-soft: rgba(245, 158, 11, 0.15);
+      --accent-bg: rgba(245, 158, 11, 0.14);
+      --text: #F3F1EC;
+      --text-muted: #9DB2A9;
+      --border: #1E382F;
+      --nav-bg: rgba(7, 19, 16, 0.86);
+      --glass-bg: rgba(14, 32, 27, 0.78);
+      --shadow-sm: 0 4px 16px -4px rgba(0, 0, 0, 0.42);
+      --shadow-md: 0 16px 36px -10px rgba(0, 0, 0, 0.58);
+      --shadow-lg: 0 24px 56px -12px rgba(0, 0, 0, 0.75);
+      --hero-bg: radial-gradient(circle at 86% 16%, rgba(245, 158, 11, 0.11), transparent 46%),
+                 radial-gradient(circle at 12% 86%, rgba(52, 211, 153, 0.08), transparent 48%);
+      --grid-line: rgba(52, 211, 153, 0.038);
+      --title-grad: linear-gradient(120deg, #34D399 0%, #6EE7B7 45%, #F59E0B 100%);
+    }
+
+    /* ==========================================================================
+       2. RESET, SCROLL PROGRESS & EDITORIAL HEADINGS
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* Fixed 3px Emerald-to-Gold Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      z-index: 100;
+      background: linear-gradient(90deg, var(--primary), var(--accent), #F59E0B);
+      box-shadow: 0 0 10px rgba(180, 83, 9, 0.45);
+      transition: width 0.08s linear;
+      pointer-events: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      padding: 82px 0;
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.3s ease;
+    }
+
+    .section-alt {
+      background-color: var(--surface-soft);
+    }
+
+    /* Refined Section Kicker Pill with Micro-Icon & Animated Gold Bar */
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 5px 13px 5px 9px;
+      border-radius: 999px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .kicker-icon {
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .kicker-bar {
+      width: 22px;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      display: inline-block;
+    }
+
+    /* Playfair Display Section Titles with Gradient Keyword & Animated Underline */
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3.8vw, 40px);
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+      position: relative;
+      display: inline-block;
+    }
+
+    .title-accent {
+      background: var(--title-grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-style: italic;
+      padding-right: 2px;
+    }
+
+    .title-underline {
+      display: block;
+      height: 3px;
+      width: 0;
+      margin-top: 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+    }
+
+    .reveal.in-view .title-underline,
+    .in-view .title-underline {
+      width: 72px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 15px;
+      max-width: 650px;
+      margin-top: 14px;
+    }
+
+    /* ==========================================================================
+       3. STICKY GLASSMORPHIC NAVBAR & BESPOKE PT CREST LOGO
+       ========================================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: var(--nav-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .nav-inner {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-crest {
+      position: relative;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+    }
+
+    .brand-crest::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 22%, rgba(255, 255, 255, 0.45) 50%, transparent 78%);
+      transform: translateX(-140%);
+      transition: transform 0.65s ease;
+      pointer-events: none;
+    }
+
+    .brand:hover .brand-crest {
+      transform: scale(1.07) rotate(-3deg);
+      box-shadow: var(--shadow-md);
+    }
+
+    .brand:hover .brand-crest::after {
+      transform: translateX(140%);
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 16.5px;
+      color: var(--text);
+      line-height: 1.15;
+    }
+
+    .brand-role {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 6px 2px;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--primary);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    .btn-nav-pdf {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 10px;
+      border: none;
+      background-color: var(--primary);
+      color: var(--primary-text);
+      font-size: 12.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-nav-pdf:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .mobile-toggle {
+      display: none;
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+      padding: 14px 20px 20px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .mobile-menu a:hover,
+    .mobile-menu a.active {
+      background-color: var(--surface-soft);
+      color: var(--primary);
+    }
+
+    @media (max-width: 880px) {
+      .nav-links, .btn-nav-pdf {
+        display: none;
+      }
+      .mobile-toggle {
+        display: inline-flex;
+      }
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION & INTERACTIVE 3D PORTRAIT CARD
+       ========================================================================== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 68px 0 76px;
+      border-bottom: 1px solid var(--border);
+      background-image:
+        var(--hero-bg),
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 100% 100%, 38px 38px, 38px 38px;
+    }
+
+    .hero-orb {
+      position: absolute;
+      border-radius: 999px;
+      filter: blur(76px);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.5;
+    }
+
+    .hero-orb-1 {
+      width: 380px;
+      height: 380px;
+      top: -110px;
+      right: -70px;
+      background: radial-gradient(circle, rgba(180, 83, 9, 0.3), transparent 70%);
+      animation: floatOrb1 14s ease-in-out infinite;
+    }
+
+    .hero-orb-2 {
+      width: 360px;
+      height: 360px;
+      bottom: -120px;
+      left: -80px;
+      background: radial-gradient(circle, rgba(6, 78, 59, 0.28), transparent 70%);
+      animation: floatOrb2 16s ease-in-out infinite;
+    }
+
+    html[data-theme="dark"] .hero-orb-1 {
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.24), transparent 70%);
+    }
+
+    html[data-theme="dark"] .hero-orb-2 {
+      background: radial-gradient(circle, rgba(52, 211, 153, 0.2), transparent 70%);
+    }
+
+    .hero > .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes floatOrb1 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(-26px, 20px) scale(1.07); }
+    }
+
+    @keyframes floatOrb2 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(24px, -22px) scale(1.09); }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background-color: var(--glass-bg);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .badge-dot {
+      position: relative;
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .badge-dot::after {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 999px;
+      border: 2px solid var(--accent);
+      opacity: 0.65;
+      animation: pulseBeacon 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    @keyframes pulseBeacon {
+      0% { transform: scale(0.8); opacity: 0.85; }
+      75%, 100% { transform: scale(2.1); opacity: 0; }
+    }
+
+    .hero-name-wrap {
+      margin-bottom: 16px;
+    }
+
+    .hero-name {
+      font-family: var(--font-serif);
+      font-size: clamp(40px, 5.6vw, 60px);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .hero-flourish {
+      display: block;
+      width: 112px;
+      height: 4px;
+      margin-top: 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary), var(--accent), transparent);
+    }
+
+    @media (max-width: 880px) {
+      .hero-flourish {
+        margin-left: auto;
+        margin-right: auto;
+        background: linear-gradient(90deg, transparent, var(--primary), var(--accent), transparent);
+      }
+    }
+
+    .hero-tagline {
+      font-size: clamp(16.5px, 2.2vw, 20.5px);
+      font-weight: 600;
+      color: var(--primary);
+      line-height: 1.45;
+      margin-bottom: 16px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 880px) {
+      .hero-meta {
+        justify-content: center;
+      }
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-summary {
+      font-size: 15px;
+      color: var(--text-muted);
+      max-width: 605px;
+      margin-bottom: 28px;
+    }
+
+    @media (max-width: 880px) {
+      .hero-summary {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    .hero-summary strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    @media (max-width: 880px) {
+      .hero-ctas {
+        justify-content: center;
+      }
+    }
+
+    .btn-primary {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      border: none;
+      background-color: var(--primary);
+      color: var(--primary-text);
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 25%, rgba(255, 255, 255, 0.28) 50%, transparent 75%);
+      transform: translateX(-130%);
+      transition: transform 0.65s ease;
+      pointer-events: none;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .btn-primary:hover::after {
+      transform: translateX(130%);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    .btn-linkedin {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
+    }
+
+    .btn-linkedin:hover {
+      background-color: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* Portrait Card with Shimmer Border & Interactive 3D Tilt */
+    .portrait-col {
+      display: flex;
+      justify-content: flex-end;
+      perspective: 1000px;
+    }
+
+    @media (max-width: 880px) {
+      .portrait-col {
+        justify-content: center;
+      }
+    }
+
+    .portrait-frame-outer {
+      position: relative;
+      width: 100%;
+      max-width: 316px;
+      padding: 8px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--primary), var(--accent), var(--primary-hover), #F59E0B);
+      background-size: 260% 260%;
+      animation: borderShimmer 8s ease infinite;
+      box-shadow: var(--shadow-lg);
+      transform-style: preserve-3d;
+      transition: transform 0.22s ease-out, box-shadow 0.3s ease;
+      will-change: transform;
+    }
+
+    @keyframes borderShimmer {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .portrait-frame {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      background-color: var(--surface);
+      aspect-ratio: 4 / 5;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .portrait-fallback {
+      width: 100%;
+      height: 100%;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      background: linear-gradient(155deg, #064E3B 0%, #042F24 100%);
+      color: #FAF8F5;
+    }
+
+    .portrait-fallback.visible {
+      display: flex;
+    }
+
+    .fallback-monogram {
+      width: 92px;
+      height: 92px;
+      border-radius: 999px;
+      border: 2px solid #F59E0B;
+      background-color: rgba(255, 255, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 34px;
+      font-weight: 700;
+      color: #FCD34D;
+      margin-bottom: 14px;
+    }
+
+    .fallback-name {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .fallback-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #A7F3D0;
+      margin-top: 4px;
+      margin-bottom: 16px;
+    }
+
+    .fallback-upload-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 10px;
+      border: none;
+      background-color: #F59E0B;
+      color: #042017;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .portrait-controls {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 10;
+      display: flex;
+      gap: 6px;
+    }
+
+    .upload-corner-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background-color: rgba(6, 78, 59, 0.86);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 600;
+      backdrop-filter: blur(6px);
+      transition: background-color 0.2s ease;
+    }
+
+    .upload-corner-btn:hover {
+      background-color: #047857;
+    }
+
+    .reset-corner-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background-color: rgba(127, 29, 29, 0.85);
+      color: #FEE2E2;
+      backdrop-filter: blur(6px);
+    }
+
+    .reset-corner-btn.visible {
+      display: inline-flex;
+    }
+
+    .portrait-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 18px 16px 14px;
+      background: linear-gradient(to top, rgba(4, 32, 23, 0.92), rgba(4, 32, 23, 0.45), transparent);
+      color: #FFFFFF;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+
+    .portrait-caption small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FCD34D;
+    }
+
+    .portrait-caption strong {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .portrait-loc-pill {
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 7px;
+      background-color: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(4px);
+    }
+
+    /* ==========================================================================
+       5. IMPACT METRICS BAR (GLASS-ACCENTED + ANIMATED COUNTERS)
+       ========================================================================== */
+    .metrics-grid {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    @media (max-width: 900px) {
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 520px) {
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .metric-card {
+      background-color: var(--glass-bg);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: 16px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+    }
+
+    .metric-card:hover {
+      transform: translateY(-4px);
+      border-top-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .metric-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .metric-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background-color: var(--surface-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .metric-card:hover .metric-icon {
+      transform: scale(1.12) rotate(-6deg);
+      background-color: var(--primary);
+      color: var(--primary-text);
+    }
+
+    .metric-label-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .metric-number {
+      font-family: var(--font-serif);
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.15;
+    }
+
+    .metric-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 5px;
+    }
+
+    /* ==========================================================================
+       6. ABOUT, COMPETENCIES & LANGUAGES
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr;
+      gap: 42px;
+      align-items: start;
+    }
+
+    @media (max-width: 860px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .about-copy p {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-top: 16px;
+    }
+
+    .about-copy strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .panel-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .panel-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .panel-card + .panel-card {
+      margin-top: 18px;
+    }
+
+    .panel-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .panel-heading-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background-color: var(--primary);
+      color: var(--primary-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pill-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .comp-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 13px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background-color: var(--surface-soft);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .comp-pill:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .comp-pill svg {
+      flex-shrink: 0;
+      color: var(--accent);
+    }
+
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .lang-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .lang-item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: 11px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .lang-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .lang-bar-track {
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background-color: var(--border);
+      overflow: hidden;
+    }
+
+    .lang-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      width: 0;
+      transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+    }
+
+    .lang-item.in-view .lang-bar-fill {
+      width: var(--lang-pct, 80%);
+    }
+
+    .lang-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .lang-level {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    /* ==========================================================================
+       7. LEADERSHIP & EXPERIENCE (CUSTOM VITAKAZE LABS LOGO)
+       ========================================================================== */
+    .exp-card {
+      margin-top: 32px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .exp-card:hover {
+      box-shadow: var(--shadow-lg);
+    }
+
+    @media (max-width: 600px) {
+      .exp-card {
+        padding: 22px;
+      }
+    }
+
+    .exp-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .exp-identity {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .vk-logo {
+      position: relative;
+      width: 56px;
+      height: 56px;
+      border-radius: 15px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .exp-card:hover .vk-logo {
+      transform: scale(1.07) rotate(-3deg);
+    }
+
+    .exp-role {
+      font-family: var(--font-serif);
+      font-size: 25px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .exp-company-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .exp-company-pill {
+      padding: 4px 11px;
+      border-radius: 999px;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .exp-sub {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .exp-date-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .exp-bullets {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    @media (max-width: 780px) {
+      .exp-bullets {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .exp-bullet-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 15px 16px;
+      border-radius: 13px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .exp-bullet-item:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+
+    .exp-bullet-item strong {
+      color: var(--text);
+    }
+
+    .bullet-check-wrap {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+      box-shadow: 0 0 0 3px rgba(6, 78, 59, 0.08);
+      transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .exp-bullet-item:hover .bullet-check-wrap {
+      transform: scale(1.12);
+      background-color: var(--primary);
+      color: var(--primary-text);
+    }
+
+    /* ==========================================================================
+       8. EDUCATION & ACADEMIC PEDIGREE (2x2 GRID WITH INSTITUTIONAL CRESTS)
+       ========================================================================== */
+    .edu-grid {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 780px) {
+      .edu-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .edu-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+    }
+
+    .edu-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary);
+    }
+
+    .edu-card.featured {
+      border-color: var(--primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .edu-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .edu-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      background-color: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .edu-badge.in-progress {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      border-color: rgba(180, 83, 9, 0.28);
+    }
+
+    .edu-crest {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .edu-card:hover .edu-crest {
+      transform: scale(1.1) rotate(-4deg);
+    }
+
+    .edu-degree {
+      font-family: var(--font-serif);
+      font-size: 20.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.28;
+    }
+
+    .edu-inst {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .edu-footer {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .edu-score {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background-color: var(--surface-soft);
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .edu-note {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       9. PROJECTS & INITIATIVES (BESPOKE EMBLEMS & SMOOTH FILTERING)
+       ========================================================================== */
+    .section-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 34px;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      background-color: var(--surface);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      transition: all 0.22s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn.active {
+      background-color: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    @media (max-width: 780px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .project-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .project-card.hidden-card {
+      display: none;
+    }
+
+    .card-pop {
+      animation: cardPopIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes cardPopIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .project-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .project-emblem {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .project-card:hover .project-emblem {
+      transform: scale(1.1) rotate(-4deg);
+    }
+
+    .project-meta-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+    }
+
+    .cat-tag {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .project-type {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .project-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 10px;
+      line-height: 1.28;
+    }
+
+    .project-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.62;
+    }
+
+    .project-tags {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .mini-tag {
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-size: 11.5px;
+      font-weight: 500;
+      background-color: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    /* ==========================================================================
+       10. PUBLICATIONS EDITORIAL FEATURE BANNER (LUXURY SHIMMER + 3D BOOK)
+       ========================================================================== */
+    .pub-banner {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #064E3B 0%, #042F24 62%, #071F18 100%);
+      color: #FAF8F5;
+      border-radius: 24px;
+      padding: 44px;
+      display: grid;
+      grid-template-columns: 0.55fr 1.45fr;
+      gap: 38px;
+      align-items: center;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+    }
+
+    .pub-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(1.5px 1.5px at 14% 22%, rgba(252, 211, 77, 0.55), transparent),
+        radial-gradient(1.5px 1.5px at 84% 18%, rgba(167, 243, 208, 0.5), transparent),
+        radial-gradient(2px 2px at 68% 78%, rgba(252, 211, 77, 0.45), transparent),
+        radial-gradient(1.5px 1.5px at 32% 84%, rgba(255, 255, 255, 0.4), transparent),
+        radial-gradient(1.5px 1.5px at 92% 62%, rgba(252, 211, 77, 0.45), transparent);
+      animation: starTwinkle 6s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    @keyframes starTwinkle {
+      0% { opacity: 0.45; }
+      100% { opacity: 0.95; }
+    }
+
+    .pub-banner > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (max-width: 780px) {
+      .pub-banner {
+        grid-template-columns: 1fr;
+        padding: 28px;
+        text-align: center;
+      }
+    }
+
+    .book-stage {
+      position: relative;
+      width: 204px;
+      margin: 0 auto;
+      perspective: 900px;
+    }
+
+    .book-mockup {
+      position: relative;
+      width: 204px;
+      height: 296px;
+      margin: 0 auto;
+      border-radius: 3px 9px 9px 3px;
+      background: linear-gradient(148deg, #1B2A8F 0%, #152275 45%, #0E1442 100%);
+      box-shadow:
+        16px 22px 38px rgba(0, 0, 0, 0.58),
+        0 6px 0 -1px #E6E3DC,
+        0 7px 0 -1px #C8C3B8,
+        inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      transform: perspective(800px) rotateY(-10deg) rotateX(2deg);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+    }
+
+    .pub-banner:hover .book-mockup {
+      transform: perspective(800px) rotateY(4deg) rotateX(-2deg) translateY(-6px);
+      box-shadow:
+        22px 30px 48px rgba(0, 0, 0, 0.66),
+        0 6px 0 -1px #ECE9E2,
+        0 7px 0 -1px #C8C3B8,
+        inset 0 0 0 1px rgba(255, 255, 255, 0.18);
+    }
+
+    /* Subtle paperback spine crease on left edge */
+    .book-spine-crease {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 14px;
+      background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0.18) 0%,
+        rgba(0, 0, 0, 0.28) 38%,
+        rgba(255, 255, 255, 0.14) 54%,
+        transparent 100%
+      );
+      z-index: 6;
+      pointer-events: none;
+    }
+
+    .book-shine {
+      position: absolute;
+      inset: -40%;
+      z-index: 7;
+      background: linear-gradient(115deg, transparent 38%, rgba(255, 255, 255, 0.22) 50%, transparent 62%);
+      transform: translateX(-100%);
+      transition: transform 0.8s ease;
+      pointer-events: none;
+    }
+
+    .pub-banner:hover .book-shine {
+      transform: translateX(100%);
+    }
+
+    /* Raw Book Cover Photo (auto-loaded if present or uploaded) */
+    .book-cover-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: none;
+      z-index: 3;
+    }
+
+    .book-cover-img.visible {
+      display: block;
+    }
+
+    /* High-Fidelity Built-In Replica of Screenshot 2026-12-05 222018.jpg */
+    .book-cover-replica {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding: 20px 14px 15px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(148deg, #1B2A8F 0%, #162378 42%, #0E1442 100%);
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .book-cover-replica.hidden-replica {
+      display: none;
+    }
+
+    /* Soft magenta-pink & violet nebula cloud cluster on middle-left & lower-left */
+    .book-nebula {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 56% 30% at 18% 52%, rgba(212, 122, 166, 0.56) 0%, rgba(139, 92, 246, 0.28) 48%, transparent 76%),
+        radial-gradient(ellipse 46% 36% at 10% 76%, rgba(139, 92, 246, 0.42) 0%, rgba(76, 29, 149, 0.26) 52%, transparent 78%),
+        radial-gradient(ellipse 40% 22% at 36% 48%, rgba(212, 122, 166, 0.28) 0%, transparent 70%);
+      filter: blur(4px);
+      z-index: 1;
+    }
+
+    .book-orbit-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .book-author-top {
+      position: relative;
+      z-index: 3;
+      font-family: var(--font-serif);
+      font-size: 9.5px;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #EEF2FF;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+      margin-top: 2px;
+    }
+
+    .book-title-group {
+      position: relative;
+      z-index: 3;
+      margin-top: 10px;
+    }
+
+    .book-title-main {
+      font-family: var(--font-serif);
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #F8FAFC;
+      text-shadow: 0 2px 10px rgba(8, 12, 42, 0.72);
+    }
+
+    .book-subtitle-main {
+      font-family: var(--font-sans);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: #F1F5F9;
+      margin-top: 4px;
+      text-shadow: 0 1px 6px rgba(8, 12, 42, 0.65);
+    }
+
+    .book-blurb {
+      position: relative;
+      z-index: 3;
+      font-family: var(--font-serif);
+      font-size: 5.55px;
+      line-height: 1.38;
+      color: #E2E8F0;
+      padding: 0 3px;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Hover-only Change Cover control */
+    .book-upload-controls {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 10;
+      display: flex;
+      gap: 4px;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+
+    .book-mockup:hover .book-upload-controls,
+    .book-mockup:focus-within .book-upload-controls {
+      opacity: 1;
+    }
+
+    .book-upload-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 8px;
+      border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background-color: rgba(14, 20, 66, 0.86);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 600;
+      backdrop-filter: blur(6px);
+    }
+
+    .book-upload-btn:hover {
+      background-color: #1B2A8F;
+    }
+
+    .book-reset-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background-color: rgba(127, 29, 29, 0.88);
+      color: #FEE2E2;
+    }
+
+    .book-reset-btn.visible {
+      display: inline-flex;
+    }
+
+    .pub-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #FCD34D;
+      margin-bottom: 10px;
+    }
+
+    .pub-title {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3.2vw, 35px);
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .pub-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: #A7F3D0;
+      margin-bottom: 16px;
+    }
+
+    .pub-desc {
+      font-size: 15px;
+      color: #E2ECE8;
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+
+    .pub-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    @media (max-width: 780px) {
+      .pub-pills {
+        justify-content: center;
+      }
+    }
+
+    .pub-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #FEF3C7;
+      border: 1px solid rgba(252, 211, 77, 0.3);
+    }
+
+    /* ==========================================================================
+       11. CERTIFICATIONS & CREDENTIALS (11 TOTAL, CUSTOM LOGOS & DYNAMIC ICONS)
+       ========================================================================== */
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    @media (max-width: 960px) {
+      .certs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .certs-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .cert-card {
+      position: relative;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--cert-brand, var(--primary));
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      overflow: hidden;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .cert-card[data-brand="ui"] { --cert-brand: #E84A27; --cert-glow: rgba(232, 74, 39, 0.18); }
+    .cert-card[data-brand="st"] { --cert-brand: #8C1515; --cert-glow: rgba(140, 21, 21, 0.18); }
+    .cert-card[data-brand="li"] { --cert-brand: #0A66C2; --cert-glow: rgba(10, 102, 194, 0.18); }
+    .cert-card[data-brand="co"] { --cert-brand: #0056D2; --cert-glow: rgba(0, 86, 210, 0.18); }
+    .cert-card[data-brand="ug"] { --cert-brand: #E11D48; --cert-glow: rgba(225, 29, 72, 0.18); }
+
+    .cert-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--cert-brand);
+      box-shadow: 0 16px 32px -10px var(--cert-glow), var(--shadow-md);
+    }
+
+    .cert-card.hidden-card {
+      display: none;
+    }
+
+    .cert-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .cert-logo-wrap {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 14px -4px rgba(0, 0, 0, 0.18);
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .cert-logo-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 25%, rgba(255, 255, 255, 0.45) 50%, transparent 75%);
+      transform: translateX(-130%);
+      transition: transform 0.65s ease;
+      pointer-events: none;
+    }
+
+    .cert-card:hover .cert-logo-wrap {
+      transform: scale(1.08) rotate(-3deg);
+    }
+
+    .cert-card:hover .cert-logo-wrap::after {
+      transform: translateX(130%);
+    }
+
+    .cert-topic-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--cert-brand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.25s ease;
+    }
+
+    .cert-card:hover .cert-topic-icon {
+      transform: translateY(-2px) scale(1.1);
+      border-color: var(--cert-brand);
+    }
+
+    .cert-topic-icon .anim-draw {
+      stroke-dasharray: 64;
+      stroke-dashoffset: 0;
+    }
+
+    .cert-card:hover .cert-topic-icon .anim-draw {
+      animation: drawStroke 0.75s ease forwards;
+    }
+
+    @keyframes drawStroke {
+      0% { stroke-dashoffset: 64; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    .cert-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.38;
+    }
+
+    .cert-issuer {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .cert-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .cert-cat-pill {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 7px;
+      background-color: var(--surface-soft);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .cert-verified-seal {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .cert-verified-seal svg {
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .cert-card:hover .cert-verified-seal svg {
+      transform: scale(1.18);
+    }
+
+    /* Scroll Reveal & Stagger Delays */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--delay, 0ms);
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-orb, .portrait-frame-outer, .badge-dot::after, .pub-banner::before, .cert-card:hover .cert-topic-icon .anim-draw {
+        animation: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .title-underline {
+        width: 72px !important;
+        transition: none !important;
+      }
+      .lang-bar-fill {
+        width: var(--lang-pct, 80%) !important;
+        transition: none !important;
+      }
+    }
+
+    /* ==========================================================================
+       12. CONTACT SECTION & FOOTER
+       ========================================================================== */
+    .contact-grid {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    @media (max-width: 860px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .contact-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .contact-card + .contact-card {
+      margin-top: 14px;
+    }
+
+    .contact-info {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background-color: var(--surface-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .contact-card:hover .contact-icon {
+      transform: scale(1.1) rotate(-5deg);
+      background-color: var(--primary);
+      color: var(--primary-text);
+    }
+
+    .contact-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .contact-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    .copy-btn {
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: var(--surface-soft);
+      color: var(--text);
+      font-size: 11.5px;
+      font-weight: 600;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .form-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 580px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 7px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background-color: var(--surface-soft);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(6, 78, 59, 0.14);
+    }
+
+    .form-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .form-note {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .form-confirm {
+      display: none;
+      text-align: center;
+      padding: 26px 10px;
+    }
+
+    .form-confirm.visible {
+      display: block;
+    }
+
+    .confirm-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background-color: var(--surface-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+
+    .site-footer {
+      background-color: #064E3B;
+      color: #D1E7DF;
+      padding: 36px 0;
+    }
+
+    html[data-theme="dark"] .site-footer {
+      background-color: #040C0A;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 13px;
+    }
+
+    /* ==========================================================================
+       13. TOAST NOTIFICATION & EXECUTIVE RESUME MODAL
+       ========================================================================== */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 60;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background-color: #064E3B;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(252, 211, 77, 0.35);
+      transform: translateY(100px);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background-color: rgba(4, 20, 15, 0.72);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 820px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .modal-id {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .modal-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid var(--primary);
+      display: none;
+    }
+
+    .modal-avatar.visible {
+      display: block;
+    }
+
+    .cv-section {
+      margin-bottom: 18px;
+    }
+
+    .cv-heading {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      margin-bottom: 8px;
+    }
+
+    .cv-text {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .cv-list {
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .cv-list li {
+      margin-bottom: 4px;
+    }
+
+    .cv-list strong {
+      color: var(--text);
+    }
+
+    /* ==========================================================================
+       14. PRINT / SAVE AS PDF OPTIMIZATION
+       ========================================================================== */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        color: #111827 !important;
+        font-size: 10.5pt;
+      }
+      .no-print,
+      .scroll-progress,
+      .navbar,
+      .toast,
+      .hero-orb,
+      .book-shine,
+      .portrait-controls,
+      .filter-bar,
+      .copy-btn,
+      .form-card,
+      .site-footer {
+        display: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .title-accent {
+        background: none !important;
+        -webkit-background-clip: initial !important;
+        color: #064E3B !important;
+      }
+      .section, .hero {
+        padding: 18px 0 !important;
+        background: #FFFFFF !important;
+        border-color: #D1D5DB !important;
+      }
+      .metric-card, .edu-card, .project-card, .exp-card, .cert-card, .panel-card {
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .modal-backdrop.open {
+        position: static !important;
+        background: #FFFFFF !important;
+        padding: 0 !important;
+      }
+      .modal-sheet {
+        max-height: none !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress no-print" aria-hidden="true"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast no-print" role="status" aria-live="polite">Copied!</div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <!-- Bespoke PT Executive Monogram Crest SVG -->
+        <div class="brand-crest" aria-hidden="true">
+          <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="42" height="42" rx="12" fill="#064E3B"/>
+            <path d="M21 4L35 11.5V29.5L21 37L7 29.5V11.5L21 4Z" fill="#042F24" stroke="#F59E0B" stroke-width="1.4"/>
+            <path d="M12 10L16 8M30 10L26 8M12 31L16 33M30 31L26 33" stroke="#FCD34D" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="21" y="25.5" text-anchor="middle" fill="#FAF8F5" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="14.5" letter-spacing="0.5">PT</text>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">Padmanabh Thakur</div>
+          <div class="brand-role">MBA &bull; Strategy &amp; Ventures</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode" title="Switch Theme">
+          <svg id="theme-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="nav-resume-btn" class="btn-nav-pdf">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>Resume / PDF</span>
+        </button>
+
+        <button type="button" id="mobile-toggle" class="icon-btn mobile-toggle" aria-label="Open Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              <span>MBA Candidate &middot; Startup Co-Founder &middot; Strategy &amp; Finance</span>
+            </div>
+
+            <div class="hero-name-wrap">
+              <h1 class="hero-name">Padmanabh Thakur</h1>
+              <span class="hero-flourish" aria-hidden="true"></span>
+            </div>
+
+            <p class="hero-tagline">Bridging entrepreneurial execution, financial intelligence, and brand strategy.</p>
+
+            <div class="hero-meta">
+              <span class="hero-meta-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Lucknow, Uttar Pradesh, India
+              </span>
+              <span>&bull;</span>
+              <span class="hero-meta-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                Mittal School of Business, LPU
+              </span>
+            </div>
+
+            <p class="hero-summary">
+              Commerce postgraduate (<strong>B.Com &amp; M.Com, University of Lucknow</strong>) pursuing an <strong>MBA</strong>, with hands-on leadership experience co-founding <strong>Vitakaze Labs</strong>—directing a 10-person team through legal setup, product build, and strategic planning.
+            </p>
+
+            <div class="hero-ctas no-print">
+              <button type="button" id="open-resume-btn" class="btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>View &amp; Download Resume</span>
+              </button>
+
+              <a href="#contact" class="btn-secondary">
+                <span>Get in Touch</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+
+              <a href="https://linkedin.com/in/padmanabh-thakur" target="_blank" rel="noopener noreferrer" class="btn-linkedin" aria-label="LinkedIn Profile" title="LinkedIn Profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Portrait Card with Interactive 3D Tilt -->
+          <div class="portrait-col">
+            <div id="portrait-tilt" class="portrait-frame-outer">
+              <div class="portrait-frame">
+                <input type="file" id="photo-upload-input" accept="image/*" style="display:none;" />
+
+                <div class="portrait-controls no-print">
+                  <button type="button" id="upload-photo-btn" class="upload-corner-btn" title="Upload or Change Photo">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FCD34D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                      <circle cx="12" cy="13" r="4"></circle>
+                    </svg>
+                    <span>Upload Photo</span>
+                  </button>
+                  <button type="button" id="reset-photo-btn" class="reset-corner-btn" title="Reset Uploaded Photo" aria-label="Reset Photo">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="1 4 1 10 7 10"></polyline>
+                      <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <img id="hero-portrait-img" src="assetsprofile.jpg.jpeg" alt="Padmanabh Thakur — Executive Portrait" />
+
+                <div id="hero-portrait-fallback" class="portrait-fallback">
+                  <div class="fallback-monogram">PT</div>
+                  <div class="fallback-name">Padmanabh Thakur</div>
+                  <div class="fallback-sub">MBA &bull; Strategy &amp; Ventures</div>
+                  <button type="button" id="fallback-upload-btn" class="fallback-upload-btn no-print">
+                    Select Your Photo
+                  </button>
+                </div>
+
+                <div class="portrait-caption">
+                  <div>
+                    <small>Executive Profile</small>
+                    <strong>Padmanabh Thakur</strong>
+                  </div>
+                  <span class="portrait-loc-pill">India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. IMPACT METRICS BAR -->
+        <div class="metrics-grid">
+          <div class="metric-card reveal" style="--delay:0ms;">
+            <div class="metric-top">
+              <div class="metric-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <span class="metric-label-tag">Leadership</span>
+            </div>
+            <div class="metric-number" data-count="10" data-suffix="+">10+</div>
+            <div class="metric-desc">Team Led at Vitakaze Labs</div>
+          </div>
+
+          <div class="metric-card reveal" style="--delay:90ms;">
+            <div class="metric-top">
+              <div class="metric-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </div>
+              <span class="metric-label-tag">Finance</span>
+            </div>
+            <div class="metric-number" data-count="10" data-suffix="+">10+</div>
+            <div class="metric-desc">Corporate Finance Case Studies Analyzed</div>
+          </div>
+
+          <div class="metric-card reveal" style="--delay:180ms;">
+            <div class="metric-top">
+              <div class="metric-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
+              </div>
+              <span class="metric-label-tag">Credentials</span>
+            </div>
+            <div class="metric-number" data-count="11" data-suffix="">11</div>
+            <div class="metric-desc">Executive Certifications (Illinois, Stanford, LinkedIn &amp; More)</div>
+          </div>
+
+          <div class="metric-card reveal" style="--delay:270ms;">
+            <div class="metric-top">
+              <div class="metric-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </div>
+              <span class="metric-label-tag">Authorship</span>
+            </div>
+            <div class="metric-number" data-count="1" data-suffix="">1</div>
+            <div class="metric-desc">Self-Published Fantasy Novel (<em>Dreamweaver's Odyssey</em>)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT & CORE COMPETENCIES -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <div class="section-kicker">
+              <span class="kicker-icon">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"></circle><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path></svg>
+              </span>
+              <span>Executive Summary</span>
+              <span class="kicker-bar"></span>
+            </div>
+            <h2 class="section-title">
+              Entrepreneurial Execution Meets <span class="title-accent">Analytical Rigor</span>
+              <span class="title-underline"></span>
+            </h2>
+            <p>
+              I am a Commerce graduate (<strong>B.Com &amp; M.Com, University of Lucknow</strong>) currently pursuing an <strong>MBA</strong> at <strong>Mittal School of Business, Lovely Professional University</strong>.
+            </p>
+            <p>
+              Before focusing on graduate management studies, I co-founded <strong>Vitakaze Labs</strong>, leading a 10-person team through legal setup, product development, and strategic planning over a full year. Today, I pair that venture-building foundation with corporate finance modeling, brand creation, and applied AI workflows.
+            </p>
+          </div>
+
+          <div>
+            <div class="panel-card reveal" style="--delay:80ms;">
+              <div class="panel-heading">
+                <span class="panel-heading-icon">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline>
+                  </svg>
+                </span>
+                <span>Core Competencies</span>
+              </div>
+              <div class="pill-wrap">
+                <span class="comp-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                  Strategic Planning
+                </span>
+                <span class="comp-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                  Financial &amp; Leverage Analysis
+                </span>
+                <span class="comp-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                  Startup Operations &amp; Legal Setup
+                </span>
+                <span class="comp-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                  Brand Creation &amp; Promotion
+                </span>
+                <span class="comp-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line></svg>
+                  Agentic AI &amp; Prompt Engineering
+                </span>
+                <span class="comp-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path></svg>
+                  Design Thinking &amp; UX/UI
+                </span>
+                <span class="comp-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                  Business Analysis
+                </span>
+                <span class="comp-pill">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path></svg>
+                  Team Leadership
+                </span>
+              </div>
+            </div>
+
+            <div class="panel-card reveal" style="--delay:160ms;">
+              <div class="panel-heading">
+                <span class="panel-heading-icon">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </span>
+                <span>Languages</span>
+              </div>
+              <div class="lang-grid">
+                <div class="lang-item reveal" style="--lang-pct: 95%;">
+                  <div class="lang-row">
+                    <span class="lang-name">English</span>
+                    <span class="lang-level">Full Professional</span>
+                  </div>
+                  <div class="lang-bar-track"><div class="lang-bar-fill"></div></div>
+                </div>
+                <div class="lang-item reveal" style="--lang-pct: 100%;">
+                  <div class="lang-row">
+                    <span class="lang-name">Hindi</span>
+                    <span class="lang-level">Native</span>
+                  </div>
+                  <div class="lang-bar-track"><div class="lang-bar-fill"></div></div>
+                </div>
+                <div class="lang-item reveal" style="--lang-pct: 100%;">
+                  <div class="lang-row">
+                    <span class="lang-name">Maithili</span>
+                    <span class="lang-level">Native</span>
+                  </div>
+                  <div class="lang-bar-track"><div class="lang-bar-fill"></div></div>
+                </div>
+                <div class="lang-item reveal" style="--lang-pct: 30%;">
+                  <div class="lang-row">
+                    <span class="lang-name">German</span>
+                    <span class="lang-level">Beginner</span>
+                  </div>
+                  <div class="lang-bar-track"><div class="lang-bar-fill"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LEADERSHIP & EXPERIENCE (CUSTOM VITAKAZE LABS LOGO) -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-kicker">
+            <span class="kicker-icon">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            </span>
+            <span>Leadership &amp; Experience</span>
+            <span class="kicker-bar"></span>
+          </div>
+          <h2 class="section-title">
+            Venture Building &amp; <span class="title-accent">Operations</span>
+            <span class="title-underline"></span>
+          </h2>
+        </div>
+
+        <article class="exp-card reveal" style="--delay:90ms;">
+          <div class="exp-header">
+            <div class="exp-identity">
+              <!-- Bespoke Vitakaze Labs Geometric Cube / Structural V-Emblem SVG -->
+              <div class="vk-logo" title="Vitakaze Labs">
+                <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="56" height="56" rx="15" fill="#064E3B"/>
+                  <polygon points="28,8 46,18 46,38 28,48 10,38 10,18" fill="#042F24" stroke="#F59E0B" stroke-width="1.6"/>
+                  <path d="M18 19L28 38L38 19" stroke="#34D399" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M23 19L28 29L33 19" stroke="#FCD34D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="exp-role">Co-Founder &amp; Director</h3>
+                <div class="exp-company-row">
+                  <span class="exp-company-pill">Vitakaze Labs</span>
+                  <span class="exp-sub">Construction Material Dealing Platform &bull; Lucknow, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="exp-date-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>Apr 2024 – Apr 2025</span>
+            </div>
+          </div>
+
+          <ul class="exp-bullets">
+            <li class="exp-bullet-item reveal" style="--delay:60ms;">
+              <span class="bullet-check-wrap">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Led a <strong>team of 10</strong> for the development of a Construction Material dealing platform.</span>
+            </li>
+            <li class="exp-bullet-item reveal" style="--delay:120ms;">
+              <span class="bullet-check-wrap">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Oversaw <strong>product development</strong> from initial concept through the building phase.</span>
+            </li>
+            <li class="exp-bullet-item reveal" style="--delay:180ms;">
+              <span class="bullet-check-wrap">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Managed <strong>strategic planning and roadmap execution</strong> during the product build.</span>
+            </li>
+            <li class="exp-bullet-item reveal" style="--delay:240ms;">
+              <span class="bullet-check-wrap">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Handled <strong>legal work</strong>, including company registration and coordination with the Chartered Accountant (CA).</span>
+            </li>
+            <li class="exp-bullet-item reveal" style="--delay:300ms;">
+              <span class="bullet-check-wrap">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Contributed to <strong>business development efforts</strong> and aligned product goals with market needs.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & ACADEMIC PEDIGREE (2x2 GRID WITH BESPOKE CREST LOGOS) -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-kicker">
+            <span class="kicker-icon">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </span>
+            <span>Academic Pedigree</span>
+            <span class="kicker-bar"></span>
+          </div>
+          <h2 class="section-title">
+            Academic <span class="title-accent">Education</span>
+            <span class="title-underline"></span>
+          </h2>
+          <p class="section-subtitle">
+            Postgraduate management and commerce credentials grounded in strategy, corporate finance, and quantitative analysis.
+          </p>
+        </div>
+
+        <div class="edu-grid">
+          <!-- Card 1: MBA — Laurel & Graduation Shield Crest -->
+          <article class="edu-card featured reveal" style="--delay:0ms;">
+            <div>
+              <div class="edu-top">
+                <span class="edu-badge in-progress">
+                  <span class="badge-dot" style="width:6px;height:6px;"></span>
+                  In Progress
+                </span>
+                <div class="edu-crest" title="Mittal School of Business, LPU">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="13" fill="#064E3B"/>
+                    <path d="M24 7L38 12.5V24.5C38 32.5 32 38.2 24 41C16 38.2 10 32.5 10 24.5V12.5L24 7Z" fill="#042F24" stroke="#F59E0B" stroke-width="1.5"/>
+                    <path d="M15 21L24 16.5L33 21L24 25.5L15 21Z" fill="#FCD34D"/>
+                    <path d="M18.5 23.5V28C21.5 30 26.5 30 29.5 28V23.5" stroke="#34D399" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="edu-degree">Master of Business Administration (MBA)</h3>
+              <p class="edu-inst">Mittal School of Business, Lovely Professional University</p>
+            </div>
+            <div class="edu-footer">
+              <span class="edu-note">Graduate Management Program</span>
+              <span class="edu-score">Pursuing</span>
+            </div>
+          </article>
+
+          <!-- Card 2: M.Com — Heritage Academic Dome/Pillar Crest -->
+          <article class="edu-card reveal" style="--delay:90ms;">
+            <div>
+              <div class="edu-top">
+                <span class="edu-badge">2025</span>
+                <div class="edu-crest" title="University of Lucknow">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="13" fill="#1E3A34"/>
+                    <path d="M14 21C14 15.5 18.5 11 24 11C29.5 11 34 15.5 34 21H14Z" fill="#F59E0B"/>
+                    <line x1="24" y1="8" x2="24" y2="11" stroke="#FCD34D" stroke-width="2" stroke-linecap="round"/>
+                    <rect x="13" y="21" width="22" height="2.5" rx="1" fill="#A7F3D0"/>
+                    <path d="M16.5 24V34M21.5 24V34M26.5 24V34M31.5 24V34" stroke="#FAF8F5" stroke-width="2.2" stroke-linecap="round"/>
+                    <rect x="12" y="34.5" width="24" height="3" rx="1.2" fill="#F59E0B"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="edu-degree">Master of Commerce (M.Com)</h3>
+              <p class="edu-inst">University of Lucknow</p>
+            </div>
+            <div class="edu-footer">
+              <span class="edu-note">Postgraduate Commerce</span>
+              <span class="edu-score">Class of 2025</span>
+            </div>
+          </article>
+
+          <!-- Card 3: B.Com — Commerce Columns & Ledger Crest -->
+          <article class="edu-card reveal" style="--delay:160ms;">
+            <div>
+              <div class="edu-top">
+                <span class="edu-badge">2022 – 2025</span>
+                <div class="edu-crest" title="University of Lucknow — B.Com">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="13" fill="#0F3D31"/>
+                    <path d="M12 18L24 11L36 18H12Z" fill="#34D399"/>
+                    <path d="M16 21V32M24 21V32M32 21V32" stroke="#FAF8F5" stroke-width="2.6" stroke-linecap="round"/>
+                    <rect x="12" y="33" width="24" height="3.5" rx="1.2" fill="#F59E0B"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="edu-degree">Bachelor of Commerce (B.Com)</h3>
+              <p class="edu-inst">University of Lucknow</p>
+            </div>
+            <div class="edu-footer">
+              <span class="edu-note">Undergraduate Degree</span>
+              <span class="edu-score">CGPA: 7.0 / 10</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Army Public School — Star & Chevron Shield Crest -->
+          <article class="edu-card reveal" style="--delay:230ms;">
+            <div>
+              <div class="edu-top">
+                <span class="edu-badge">2020 &amp; 2022</span>
+                <div class="edu-crest" title="Army Public School, Lucknow">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="13" fill="#7C2D12"/>
+                    <path d="M24 8L37 13V24.5C37 32 31.5 37.5 24 40C16.5 37.5 11 32 11 24.5V13L24 8Z" fill="#451A03" stroke="#FCD34D" stroke-width="1.5"/>
+                    <polygon points="24,13 25.8,17.2 30.4,17.5 26.8,20.4 28,24.8 24,22.4 20,24.8 21.2,20.4 17.6,17.5 22.2,17.2" fill="#FCD34D"/>
+                    <path d="M16.5 29L24 33.5L31.5 29" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="edu-degree">Senior Secondary &amp; High School</h3>
+              <p class="edu-inst">Army Public School, Lucknow</p>
+            </div>
+            <div class="edu-footer">
+              <span class="edu-score">Class XII (2022): 80%</span>
+              <span class="edu-score">Class X (2020): 83%</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS & INITIATIVES (BESPOKE PROJECT EMBLEMS & SMOOTH FILTERS) -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="reveal">
+            <div class="section-kicker">
+              <span class="kicker-icon">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </span>
+              <span>Applied Work &amp; Research</span>
+              <span class="kicker-bar"></span>
+            </div>
+            <h2 class="section-title">
+              Projects &amp; <span class="title-accent">Initiatives</span>
+              <span class="title-underline"></span>
+            </h2>
+          </div>
+
+          <div id="project-filters" class="filter-bar no-print" role="group" aria-label="Filter Projects">
+            <button type="button" class="filter-btn active" data-filter="all">All (4)</button>
+            <button type="button" class="filter-btn" data-filter="marketing">Marketing &amp; Brand Strategy</button>
+            <button type="button" class="filter-btn" data-filter="finance">Finance &amp; Strategy</button>
+            <button type="button" class="filter-btn" data-filter="hr">HR &amp; Operations</button>
+            <button type="button" class="filter-btn" data-filter="creative">Creative &amp; Publishing</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Glamora — Faceted Diamond & Gift-Ribbon Emblem -->
+          <article class="project-card reveal" data-category="marketing" style="--delay:0ms;">
+            <div>
+              <div class="project-head">
+                <div class="project-emblem" title="Glamora">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="13" fill="#064E3B"/>
+                    <polygon points="16,15 32,15 38,22 24,37 10,22" fill="#F59E0B" fill-opacity="0.2" stroke="#FCD34D" stroke-width="1.8" stroke-linejoin="round"/>
+                    <polyline points="10,22 38,22" stroke="#FCD34D" stroke-width="1.5"/>
+                    <polyline points="16,15 20,22 24,37 28,22 32,15" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="project-meta-right">
+                  <span class="cat-tag">Marketing &amp; Brand Strategy</span>
+                  <span class="project-type">MBA BrandSell</span>
+                </div>
+              </div>
+              <h3 class="project-title">Glamora — MBA BrandSell Project</h3>
+              <p class="project-desc">
+                Created and promoted a jewelry and gift box brand named <strong>Glamora</strong> during the MBA BrandSell initiative, encompassing brand identity, curated jewelry &amp; gift box positioning, packaging design, and promotional campaign execution.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span class="mini-tag">Brand Creation</span>
+              <span class="mini-tag">Packaging Design</span>
+              <span class="mini-tag">Promotional Campaign</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Business Finance Analysis — Dynamic Bars & Trendline Emblem -->
+          <article class="project-card reveal" data-category="finance" style="--delay:90ms;">
+            <div>
+              <div class="project-head">
+                <div class="project-emblem" title="Business Finance Analysis">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="13" fill="#0E2F26"/>
+                    <rect x="11" y="27" width="5" height="10" rx="1.5" fill="#34D399"/>
+                    <rect x="21" y="21" width="5" height="16" rx="1.5" fill="#34D399"/>
+                    <rect x="31" y="15" width="5" height="22" rx="1.5" fill="#F59E0B"/>
+                    <path d="M12 21L22 15L34 11" stroke="#FCD34D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="34" cy="11" r="2.2" fill="#FCD34D"/>
+                  </svg>
+                </div>
+                <div class="project-meta-right">
+                  <span class="cat-tag">Finance &amp; Strategy</span>
+                  <span class="project-type">10+ Case Studies</span>
+                </div>
+              </div>
+              <h3 class="project-title">Business Finance Analysis</h3>
+              <p class="project-desc">
+                Analyzed operating, financial, and combined leverage across <strong>10+ case studies</strong> to evaluate the cost of capital across different debt and equity funding structures.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span class="mini-tag">Operating Leverage</span>
+              <span class="mini-tag">Financial Leverage</span>
+              <span class="mini-tag">Cost of Capital</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Recruitment Trends — Connected Talent Network Nodes Emblem -->
+          <article class="project-card reveal" data-category="hr" style="--delay:160ms;">
+            <div>
+              <div class="project-head">
+                <div class="project-emblem" title="Recruitment Trends in Indian Startups">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="13" fill="#13382E"/>
+                    <line x1="24" y1="14" x2="14" y2="31" stroke="#34D399" stroke-width="1.8"/>
+                    <line x1="24" y1="14" x2="34" y2="31" stroke="#34D399" stroke-width="1.8"/>
+                    <line x1="14" y1="31" x2="34" y2="31" stroke="#F59E0B" stroke-width="1.8"/>
+                    <circle cx="24" cy="14" r="4.5" fill="#FCD34D"/>
+                    <circle cx="14" cy="31" r="4" fill="#34D399"/>
+                    <circle cx="34" cy="31" r="4" fill="#34D399"/>
+                  </svg>
+                </div>
+                <div class="project-meta-right">
+                  <span class="cat-tag">HR &amp; Operations</span>
+                  <span class="project-type">Industry Research</span>
+                </div>
+              </div>
+              <h3 class="project-title">Recruitment Trends in Indian Startups</h3>
+              <p class="project-desc">
+                Researched hiring channels, employer branding strategies, and onboarding practices used by Indian startups to attract, ramp up, and retain multidisciplinary talent.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span class="mini-tag">Hiring Channels</span>
+              <span class="mini-tag">Employer Branding</span>
+              <span class="mini-tag">Onboarding</span>
+            </div>
+          </article>
+
+          <!-- Project 4: Dreamweaver's Odyssey — Golden Quill & Woven Thread Emblem -->
+          <article class="project-card reveal" data-category="creative" style="--delay:230ms;">
+            <div>
+              <div class="project-head">
+                <div class="project-emblem" title="Dreamweaver's Odyssey">
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="13" fill="#064E3B"/>
+                    <path d="M35 11C26 12 18 20 15 33L13 37L17 35C30 32 36 22 35 11Z" fill="#F59E0B" fill-opacity="0.24" stroke="#FCD34D" stroke-width="1.8" stroke-linejoin="round"/>
+                    <path d="M13 37C19 30 26 23 34 12" stroke="#FCD34D" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M12 28C18 35 28 36 36 31" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 2"/>
+                  </svg>
+                </div>
+                <div class="project-meta-right">
+                  <span class="cat-tag">Creative &amp; Publishing</span>
+                  <span class="project-type">Self-Published 2023</span>
+                </div>
+              </div>
+              <h3 class="project-title">Dreamweaver's Odyssey: Threads of Unity</h3>
+              <p class="project-desc">
+                Wrote and self-published (2023) a full-length fantasy novel exploring themes of destiny, unity, and emotional resilience—demonstrating disciplined long-form execution and storytelling.
+              </p>
+            </div>
+            <div class="project-tags">
+              <span class="mini-tag">Full-Length Novel</span>
+              <span class="mini-tag">Self-Published</span>
+              <span class="mini-tag">Narrative Craft</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PUBLICATIONS & INDEPENDENT WORK (EDITORIAL FEATURE BANNER) -->
+    <section class="section">
+      <div class="container">
+        <div class="pub-banner reveal">
+          <div class="book-stage">
+            <input type="file" id="book-upload-input" accept="image/*" style="display:none;" />
+
+            <div class="book-mockup">
+              <div class="book-spine-crease" aria-hidden="true"></div>
+              <div class="book-shine" aria-hidden="true"></div>
+
+              <div class="book-upload-controls no-print">
+                <button type="button" id="upload-book-btn" class="book-upload-btn" title="Upload Book Cover Photo">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#FCD34D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                  <span>Change Cover</span>
+                </button>
+                <button type="button" id="reset-book-btn" class="book-reset-btn" title="Reset Book Cover" aria-label="Reset Book Cover">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+                </button>
+              </div>
+
+              <!-- External/Uploaded Book Cover Photo -->
+              <img id="book-cover-img" class="book-cover-img" src="Screenshot 2026-12-05 222018.jpg" alt="Dreamweaver's Odyssey: Threads of Unity Book Cover" />
+
+              <!-- High-Fidelity Built-In Fallback Replica -->
+              <div id="book-cover-replica" class="book-cover-replica">
+                <div class="book-nebula" aria-hidden="true"></div>
+                <svg class="book-orbit-svg" viewBox="0 0 204 296" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <defs>
+                    <filter id="starGlow" x="-50%" y="-50%" width="200%" height="200%">
+                      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+                      <feMerge>
+                        <feMergeNode in="blur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                      </feMerge>
+                    </filter>
+                  </defs>
+                  <!-- Delicate tilted elliptical orbit -->
+                  <ellipse cx="98" cy="136" rx="74" ry="27" transform="rotate(-34 98 136)" stroke="rgba(224, 231, 255, 0.28)" stroke-width="0.9"/>
+                  <!-- Upper 4-point star above DREAMWEAVER'S -->
+                  <path d="M104 75L105.6 80.4L111 82L105.6 83.6L104 89L102.4 83.6L97 82L102.4 80.4L104 75Z" fill="#FFFFFF" filter="url(#starGlow)"/>
+                  <!-- Lower-left 4-point star on the orbit curve -->
+                  <path d="M52 174L53.6 179.4L59 181L53.6 182.6L52 188L50.4 182.6L45 181L50.4 179.4L52 174Z" fill="#FFFFFF" filter="url(#starGlow)"/>
+                </svg>
+
+                <div class="book-author-top">PADMANABH THAKUR</div>
+
+                <div class="book-title-group">
+                  <div class="book-title-main">DREAMWEAVER'S<br />ODYSSEY</div>
+                  <div class="book-subtitle-main">Threads of Unity</div>
+                </div>
+
+                <p class="book-blurb">
+                  &ldquo;Embark on a mesmerizing odyssey into a world where dreams and reality entwine. Join the adventure, where mythical realms comes to life, and the ordinary individuals discover extraordinary destinies. &lsquo;Dreamweaver&rsquo;s Odyssey: Threads Of Unity&rsquo; invites you on a journey beyond imagination, where the threads of dreams weave the fabric of existence. Let your imagination take flight.&rdquo;
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="pub-kicker">Publications &amp; Independent Work</div>
+            <h2 class="pub-title">Dreamweaver's Odyssey: Threads of Unity</h2>
+            <div class="pub-meta">Author &bull; Self-Published &bull; 2023</div>
+            <p class="pub-desc">
+              A full-length original fantasy novel crafted and independently published in 2023, weaving together themes of destiny, collective unity, and emotional resilience. Beyond creative authorship, the project reflects end-to-end editorial planning, world-building architecture, and independent release execution.
+            </p>
+            <div class="pub-pills">
+              <span class="pub-pill">Fantasy Fiction</span>
+              <span class="pub-pill">Independent Publishing</span>
+              <span class="pub-pill">Long-Form Storytelling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CERTIFICATIONS & CREDENTIALS (EXACT 11 CERTIFICATES) -->
+    <section id="credentials" class="section section-alt">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="reveal">
+            <div class="section-kicker">
+              <span class="kicker-icon">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              </span>
+              <span>Verified Upskilling</span>
+              <span class="kicker-bar"></span>
+            </div>
+            <h2 class="section-title">
+              Certifications &amp; <span class="title-accent">Credentials (11)</span>
+              <span class="title-underline"></span>
+            </h2>
+          </div>
+
+          <div id="cert-filters" class="filter-bar no-print" role="group" aria-label="Filter Certifications by Issuer">
+            <button type="button" class="filter-btn active" data-issuer="all">All (11)</button>
+            <button type="button" class="filter-btn" data-issuer="linkedin">LinkedIn Learning (6)</button>
+            <button type="button" class="filter-btn" data-issuer="universities">Universities &amp; Coursera (3)</button>
+            <button type="button" class="filter-btn" data-issuer="upgrad">upGrad (2)</button>
+          </div>
+        </div>
+
+        <div class="certs-grid">
+          <!-- 1. University of Illinois -->
+          <article class="cert-card reveal" data-issuer="universities" data-brand="ui">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="University of Illinois">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#13294B"/>
+                    <path d="M12 10H32V16H27V28H32V34H12V28H17V16H12V10Z" fill="#E84A27"/>
+                    <path d="M14 12H30V14.5H25.5V29.5H30V32H14V29.5H18.5V14.5H14V12Z" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Valuation &amp; Finance">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path class="anim-draw" d="M3 17l6-6 4 4 8-8"/>
+                    <polyline points="17 7 21 7 21 11"/>
+                    <line x1="3" y1="21" x2="21" y2="21"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Investment Banking: Financial Analysis and Valuation</div>
+                <div class="cert-issuer">University of Illinois</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Valuation &amp; Finance</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 2. Stanford University -->
+          <article class="cert-card reveal" data-issuer="universities" data-brand="st">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="Stanford University">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#8C1515"/>
+                    <path d="M22 8L33 12.5V22.5C33 29.2 28.1 34.4 22 36.5C15.9 34.4 11 29.2 11 22.5V12.5L22 8Z" fill="#6F1010" stroke="#FCD34D" stroke-width="1.3"/>
+                    <path d="M22 13L27 21H24.2L28 27H16L19.8 21H17L22 13Z" fill="#22C55E"/>
+                    <rect x="20.7" y="27" width="2.6" height="4.5" rx="0.8" fill="#FCD34D"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Statistics">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path class="anim-draw" d="M2 19c4 0 5-13 10-13s6 13 10 13"/>
+                    <line x1="12" y1="6" x2="12" y2="19" stroke-dasharray="2 2"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Introduction to Statistics</div>
+                <div class="cert-issuer">Stanford University</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Statistics</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 3. LinkedIn Learning 1 -->
+          <article class="cert-card reveal" data-issuer="linkedin" data-brand="li">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="LinkedIn Learning">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#0A66C2"/>
+                    <rect x="11" y="18.5" width="4.4" height="14.5" rx="1" fill="#FFFFFF"/>
+                    <circle cx="13.2" cy="13.2" r="2.6" fill="#FFFFFF"/>
+                    <path d="M19.5 18.5H23.7V20.6C24.5 19.3 26.2 18.2 28.4 18.2C32.2 18.2 33.5 20.6 33.5 24.4V33H29.1V25.3C29.1 23.2 28.4 22 26.6 22C24.7 22 23.9 23.3 23.9 25.3V33H19.5V18.5Z" fill="#FFFFFF"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Financial Modeling">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path class="anim-draw" d="M7 15v-3M12 15V9M17 15v-5"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Financial Modeling Foundations</div>
+                <div class="cert-issuer">LinkedIn Learning</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Financial Modeling</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 4. LinkedIn Learning 2 -->
+          <article class="cert-card reveal" data-issuer="linkedin" data-brand="li">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="LinkedIn Learning">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#0A66C2"/>
+                    <rect x="11" y="18.5" width="4.4" height="14.5" rx="1" fill="#FFFFFF"/>
+                    <circle cx="13.2" cy="13.2" r="2.6" fill="#FFFFFF"/>
+                    <path d="M19.5 18.5H23.7V20.6C24.5 19.3 26.2 18.2 28.4 18.2C32.2 18.2 33.5 20.6 33.5 24.4V33H29.1V25.3C29.1 23.2 28.4 22 26.6 22C24.7 22 23.9 23.3 23.9 25.3V33H19.5V18.5Z" fill="#FFFFFF"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Econometrics &amp; Stata">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 3v18h18"/>
+                    <path class="anim-draw" d="M6 17L19 6"/>
+                    <circle cx="9" cy="12" r="1.2" fill="currentColor"/>
+                    <circle cx="14" cy="13" r="1.2" fill="currentColor"/>
+                    <circle cx="16" cy="7" r="1.2" fill="currentColor"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Advanced and Specialized Statistics with Stata</div>
+                <div class="cert-issuer">LinkedIn Learning</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Statistics &amp; Stata</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 5. LinkedIn Learning 3 -->
+          <article class="cert-card reveal" data-issuer="linkedin" data-brand="li">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="LinkedIn Learning">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#0A66C2"/>
+                    <rect x="11" y="18.5" width="4.4" height="14.5" rx="1" fill="#FFFFFF"/>
+                    <circle cx="13.2" cy="13.2" r="2.6" fill="#FFFFFF"/>
+                    <path d="M19.5 18.5H23.7V20.6C24.5 19.3 26.2 18.2 28.4 18.2C32.2 18.2 33.5 20.6 33.5 24.4V33H29.1V25.3C29.1 23.2 28.4 22 26.6 22C24.7 22 23.9 23.3 23.9 25.3V33H19.5V18.5Z" fill="#FFFFFF"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Data Visualization">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path class="anim-draw" d="M21.21 15.89A10 10 0 1 1 8 2.83"/>
+                    <path d="M22 12A10 10 0 0 0 12 2v10z"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Basics of Data Visualization Analysis</div>
+                <div class="cert-issuer">LinkedIn Learning</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Data Visualization</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 6. LinkedIn Learning 4 -->
+          <article class="cert-card reveal" data-issuer="linkedin" data-brand="li">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="LinkedIn Learning">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#0A66C2"/>
+                    <rect x="11" y="18.5" width="4.4" height="14.5" rx="1" fill="#FFFFFF"/>
+                    <circle cx="13.2" cy="13.2" r="2.6" fill="#FFFFFF"/>
+                    <path d="M19.5 18.5H23.7V20.6C24.5 19.3 26.2 18.2 28.4 18.2C32.2 18.2 33.5 20.6 33.5 24.4V33H29.1V25.3C29.1 23.2 28.4 22 26.6 22C24.7 22 23.9 23.3 23.9 25.3V33H19.5V18.5Z" fill="#FFFFFF"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Databricks &amp; Data BI">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon class="anim-draw" points="12 2 2 7 12 12 22 7 12 2"/>
+                    <polyline points="2 12 12 17 22 12"/>
+                    <polyline points="2 17 12 22 22 17"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Databricks Certified Data Analyst Associate Cert Prep</div>
+                <div class="cert-issuer">LinkedIn Learning</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Data &amp; BI</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 7. LinkedIn Learning 5 -->
+          <article class="cert-card reveal" data-issuer="linkedin" data-brand="li">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="LinkedIn Learning">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#0A66C2"/>
+                    <rect x="11" y="18.5" width="4.4" height="14.5" rx="1" fill="#FFFFFF"/>
+                    <circle cx="13.2" cy="13.2" r="2.6" fill="#FFFFFF"/>
+                    <path d="M19.5 18.5H23.7V20.6C24.5 19.3 26.2 18.2 28.4 18.2C32.2 18.2 33.5 20.6 33.5 24.4V33H29.1V25.3C29.1 23.2 28.4 22 26.6 22C24.7 22 23.9 23.3 23.9 25.3V33H19.5V18.5Z" fill="#FFFFFF"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Excel Dynamic Arrays">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect class="anim-draw" x="3" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Excel: Financial Modeling with Dynamic Arrays</div>
+                <div class="cert-issuer">LinkedIn Learning</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Excel &amp; Modeling</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 8. LinkedIn Learning 6 -->
+          <article class="cert-card reveal" data-issuer="linkedin" data-brand="li">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="LinkedIn Learning">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#0A66C2"/>
+                    <rect x="11" y="18.5" width="4.4" height="14.5" rx="1" fill="#FFFFFF"/>
+                    <circle cx="13.2" cy="13.2" r="2.6" fill="#FFFFFF"/>
+                    <path d="M19.5 18.5H23.7V20.6C24.5 19.3 26.2 18.2 28.4 18.2C32.2 18.2 33.5 20.6 33.5 24.4V33H29.1V25.3C29.1 23.2 28.4 22 26.6 22C24.7 22 23.9 23.3 23.9 25.3V33H19.5V18.5Z" fill="#FFFFFF"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Excel Data Analytics">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon class="anim-draw" points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Excel for Data Analytics</div>
+                <div class="cert-issuer">LinkedIn Learning</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Data Analytics</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 9. Coursera -->
+          <article class="cert-card reveal" data-issuer="universities" data-brand="co">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="Coursera">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#0056D2"/>
+                    <path d="M29.8 27.6C28 29.8 25.3 31.2 22.2 31.2C16.8 31.2 12.6 27.2 12.6 22C12.6 16.8 16.8 12.8 22.2 12.8C25.3 12.8 28 14.2 29.8 16.4L26.3 19C25.3 17.7 23.9 16.9 22.2 16.9C19.3 16.9 17.1 19.1 17.1 22C17.1 24.9 19.3 27.1 22.2 27.1C23.9 27.1 25.3 26.3 26.3 25L29.8 27.6Z" fill="#FFFFFF"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Process Management">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="6" height="6" rx="1"/>
+                    <rect x="15" y="14" width="6" height="6" rx="1"/>
+                    <path class="anim-draw" d="M9 7h4a2 2 0 0 1 2 2v5"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Business Analysis &amp; Process Management</div>
+                <div class="cert-issuer">Coursera</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Process Strategy</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 10. upGrad 1 -->
+          <article class="cert-card reveal" data-issuer="upgrad" data-brand="ug">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="upGrad">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#E11D48"/>
+                    <path d="M13 24L22 14L31 24" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M17 31L22 25.5L27 31" stroke="#FDE047" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="International Business">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path class="anim-draw" d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">International Business Environment</div>
+                <div class="cert-issuer">upGrad</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Global Strategy</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+
+          <!-- 11. upGrad 2 -->
+          <article class="cert-card reveal" data-issuer="upgrad" data-brand="ug">
+            <div>
+              <div class="cert-head">
+                <div class="cert-logo-wrap" title="upGrad">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="44" height="44" rx="12" fill="#E11D48"/>
+                    <path d="M13 24L22 14L31 24" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M17 31L22 25.5L27 31" stroke="#FDE047" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="cert-topic-icon" title="Business Analyst">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <circle class="anim-draw" cx="12" cy="12" r="5"/>
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+                  </svg>
+                </div>
+              </div>
+              <div style="margin-top:14px;">
+                <div class="cert-name">Business Analyst</div>
+                <div class="cert-issuer">upGrad</div>
+              </div>
+            </div>
+            <div class="cert-foot">
+              <span class="cert-cat-pill">Business Analytics</span>
+              <span class="cert-verified-seal">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                Verified
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-kicker">
+            <span class="kicker-icon">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </span>
+            <span>Connect &amp; Collaborate</span>
+            <span class="kicker-bar"></span>
+          </div>
+          <h2 class="section-title">
+            Initiate a <span class="title-accent">Conversation</span>
+            <span class="title-underline"></span>
+          </h2>
+          <p class="section-subtitle">
+            Open to MBA internships, corporate strategy &amp; financial analysis roles, brand initiatives, and venture collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal" style="--delay:60ms;">
+            <!-- Email -->
+            <div class="contact-card">
+              <div class="contact-info">
+                <div class="contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <a href="mailto:padmanabhthakur72@gmail.com" class="contact-val">padmanabhthakur72@gmail.com</a>
+                </div>
+              </div>
+              <button type="button" class="copy-btn no-print" data-copy="padmanabhthakur72@gmail.com">Copy</button>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-card">
+              <div class="contact-info">
+                <div class="contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <a href="tel:+919565314425" class="contact-val">+91 95653 14425</a>
+                </div>
+              </div>
+              <button type="button" class="copy-btn no-print" data-copy="+91 95653 14425">Copy</button>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="contact-card">
+              <div class="contact-info">
+                <div class="contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">LinkedIn</div>
+                  <a href="https://linkedin.com/in/padmanabh-thakur" target="_blank" rel="noopener noreferrer" class="contact-val">linkedin.com/in/padmanabh-thakur</a>
+                </div>
+              </div>
+              <a href="https://linkedin.com/in/padmanabh-thakur" target="_blank" rel="noopener noreferrer" class="copy-btn no-print">Open</a>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-card">
+              <div class="contact-info">
+                <div class="contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-val">Lucknow, Uttar Pradesh, India</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="form-card no-print reveal" style="--delay:140ms;">
+            <form id="contact-form">
+              <div class="form-row">
+                <div class="field">
+                  <label for="f-name">Your Name</label>
+                  <input id="f-name" type="text" required placeholder="e.g., Rohan Verma" />
+                </div>
+                <div class="field">
+                  <label for="f-email">Email Address</label>
+                  <input id="f-email" type="email" required placeholder="name@company.com" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-subject">Subject</label>
+                <input id="f-subject" type="text" required placeholder="MBA Internship / Strategy Role / Collaboration" />
+              </div>
+
+              <div class="field">
+                <label for="f-message">Message</label>
+                <textarea id="f-message" rows="4" required placeholder="Share details about the opportunity or discussion..."></textarea>
+              </div>
+
+              <div class="form-footer">
+                <span class="form-note">Direct response within 24 hours.</span>
+                <button type="submit" class="btn-primary">
+                  <span>Send Message</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <div id="form-confirm" class="form-confirm">
+              <div class="confirm-circle">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <h3 style="font-family:var(--font-serif);font-size:22px;margin-bottom:8px;">Inquiry Ready</h3>
+              <p id="confirm-text" style="font-size:14px;color:var(--text-muted);margin-bottom:20px;"></p>
+              <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
+                <a id="mailto-btn" href="mailto:padmanabhthakur72@gmail.com" class="btn-primary">Open in Mail Client</a>
+                <button type="button" id="reset-form-btn" class="btn-secondary">Send Another</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER WITH BESPOKE PT CREST -->
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <div style="display:flex;align-items:center;gap:11px;">
+        <svg width="34" height="34" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="42" height="42" rx="11" fill="#042F24"/>
+          <path d="M21 4L35 11.5V29.5L21 37L7 29.5V11.5L21 4Z" fill="#064E3B" stroke="#F59E0B" stroke-width="1.5"/>
+          <text x="21" y="25.5" text-anchor="middle" fill="#FEF3C7" font-family="Playfair Display, Georgia, serif" font-weight="700" font-size="14">PT</text>
+        </svg>
+        <strong style="color:#FFFFFF;font-family:var(--font-serif);font-size:16px;">Padmanabh Thakur</strong>
+      </div>
+      <div>&copy; <span id="year-span"></span> Padmanabh Thakur &bull; Lucknow, Uttar Pradesh, India</div>
+    </div>
+  </footer>
+
+  <!-- 10. EXECUTIVE RESUME MODAL -->
+  <div id="resume-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-cv-title">
+    <div class="modal-sheet">
+      <div class="modal-top">
+        <div class="modal-id">
+          <img id="modal-avatar" class="modal-avatar" src="assetsprofile.jpg.jpeg" alt="Padmanabh Thakur" />
+          <div>
+            <div style="font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent);font-weight:700;">Executive Curriculum Vitae</div>
+            <h2 id="modal-cv-title" style="font-family:var(--font-serif);font-size:24px;line-height:1.15;">Padmanabh Thakur</h2>
+            <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-top:4px;">
+              Lucknow, India &bull; +91 95653 14425 &bull; padmanabhthakur72@gmail.com &bull; linkedin.com/in/padmanabh-thakur
+            </div>
+          </div>
+        </div>
+
+        <div class="no-print" style="display:flex;gap:8px;">
+          <button type="button" onclick="window.print()" class="btn-nav-pdf" style="display:inline-flex;">Print / Save as PDF</button>
+          <button type="button" id="close-resume-btn" class="icon-btn" aria-label="Close Resume Modal">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <div class="cv-heading">Profile</div>
+        <p class="cv-text">
+          Commerce graduate (B.Com &amp; M.Com, University of Lucknow) pursuing an MBA at Mittal School of Business, Lovely Professional University, with experience co-founding Vitakaze Labs where I led a 10-person team through legal setup, product development, and strategic planning over a year.
+        </p>
+      </div>
+
+      <div class="cv-section">
+        <div class="cv-heading">Experience</div>
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:13.5px;font-weight:700;margin-bottom:4px;">
+          <span>Co-Founder &amp; Director | Vitakaze Labs (Lucknow, India)</span>
+          <span style="font-family:var(--font-mono);font-size:11.5px;color:var(--accent);">Apr 2024 – Apr 2025</span>
+        </div>
+        <ul class="cv-list">
+          <li>Led a team of 10 for the development of a Construction Material dealing platform.</li>
+          <li>Oversaw product development from initial concept through the building phase and managed strategic roadmap execution.</li>
+          <li>Handled legal work, including company registration and coordination with the Chartered Accountant (CA).</li>
+          <li>Contributed to business development efforts and aligned product goals with market needs.</li>
+        </ul>
+      </div>
+
+      <div class="cv-section">
+        <div class="cv-heading">Education</div>
+        <ul class="cv-list">
+          <li><strong>Master of Business Administration (MBA)</strong> — Mittal School of Business, Lovely Professional University (In Progress)</li>
+          <li><strong>Master of Commerce (M.Com)</strong> — University of Lucknow (2025)</li>
+          <li><strong>Bachelor of Commerce (B.Com)</strong> — University of Lucknow (2022 – 2025 | CGPA: 7.0/10)</li>
+          <li><strong>Senior Secondary &amp; High School</strong> — Army Public School, Lucknow (Class XII 2022: 80% | Class X 2020: 83%)</li>
+        </ul>
+      </div>
+
+      <div class="cv-section">
+        <div class="cv-heading">Projects &amp; Research</div>
+        <ul class="cv-list">
+          <li><strong>Glamora (MBA BrandSell Project):</strong> Created and promoted a jewelry and curated gift box brand including identity, packaging, and promotional strategy.</li>
+          <li><strong>Business Finance Analysis:</strong> Analyzed operating, financial, and combined leverage across 10+ case studies to evaluate cost of capital.</li>
+          <li><strong>Recruitment Trends in Indian Startups:</strong> Researched hiring channels, employer branding, and onboarding practices.</li>
+        </ul>
+      </div>
+
+      <div class="cv-section">
+        <div class="cv-heading">Certifications (11)</div>
+        <ul class="cv-list">
+          <li><strong>Universities &amp; Coursera (3):</strong> Investment Banking: Financial Analysis and Valuation (University of Illinois); Introduction to Statistics (Stanford University); Business Analysis &amp; Process Management (Coursera).</li>
+          <li><strong>LinkedIn Learning (6):</strong> Financial Modeling Foundations; Advanced and Specialized Statistics with Stata; Basics of Data Visualization Analysis; Databricks Certified Data Analyst Associate Cert Prep; Excel: Financial Modeling with Dynamic Arrays; Excel for Data Analytics.</li>
+          <li><strong>upGrad (2):</strong> International Business Environment; Business Analyst.</li>
+        </ul>
+      </div>
+
+      <div class="cv-section" style="margin-bottom:0;">
+        <div class="cv-heading">Publications &amp; Languages</div>
+        <p class="cv-text">
+          <strong>Publication:</strong> <em>Dreamweaver's Odyssey: Threads of Unity</em> — Author, Self-Published (2023).<br />
+          <strong>Languages:</strong> English (Full Professional), Hindi (Native), Maithili (Native), German (Beginner).
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       VANILLA JAVASCRIPT — ZERO EXTERNAL DEPENDENCIES
+       ======================================================================== -->
+  <script>
+    (function () {
+      "use strict";
+
+      /* 1. Dynamic Year */
+      document.getElementById("year-span").textContent = new Date().getFullYear();
+
+      /* 2. Fixed Top Scroll Progress Bar & Active Nav Scrollspy */
+      const progressBar = document.getElementById("scroll-progress");
+      const navLinks = document.querySelectorAll(".nav-links a, .mobile-menu a");
+      const sections = document.querySelectorAll("main section[id]");
+
+      function updateScrollUI() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        progressBar.style.width = pct + "%";
+
+        let currentId = "";
+        sections.forEach(function (sec) {
+          const top = sec.offsetTop - 130;
+          if (scrollTop >= top) {
+            currentId = sec.getAttribute("id");
+          }
+        });
+        navLinks.forEach(function (link) {
+          const href = link.getAttribute("href");
+          link.classList.toggle("active", href === "#" + currentId);
+        });
+      }
+
+      window.addEventListener("scroll", updateScrollUI, { passive: true });
+      updateScrollUI();
+
+      /* 3. Toast Helper */
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2600);
+      }
+
+      /* 4. Light / Dark Theme Toggle (Emerald & Warm Ivory <-> Midnight Emerald) */
+      const htmlEl = document.documentElement;
+      const themeToggleBtn = document.getElementById("theme-toggle");
+      const themeSvg = document.getElementById("theme-svg");
+      const THEME_KEY = "pt-emerald-theme";
+
+      function setTheme(mode) {
+        if (mode === "dark") {
+          htmlEl.setAttribute("data-theme", "dark");
+          themeSvg.innerHTML =
+            '<circle cx="12" cy="12" r="5"></circle>' +
+            '<line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line>' +
+            '<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>' +
+            '<line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line>' +
+            '<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+        } else {
+          htmlEl.removeAttribute("data-theme");
+          themeSvg.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+        }
+        try { localStorage.setItem(THEME_KEY, mode); } catch (e) {}
+      }
+
+      const savedTheme = localStorage.getItem(THEME_KEY);
+      if (savedTheme === "dark") setTheme("dark");
+
+      themeToggleBtn.addEventListener("click", function () {
+        const isDark = htmlEl.getAttribute("data-theme") === "dark";
+        setTheme(isDark ? "light" : "dark");
+      });
+
+      /* 5. Mobile Menu Toggle */
+      const mobileToggle = document.getElementById("mobile-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+      mobileToggle.addEventListener("click", function () {
+        mobileMenu.classList.toggle("open");
+      });
+      mobileMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          mobileMenu.classList.remove("open");
+        });
+      });
+
+      /* 6. Interactive 3D Tilt on Portrait Card */
+      const portraitTilt = document.getElementById("portrait-tilt");
+      const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (portraitTilt && !prefersReducedMotion) {
+        portraitTilt.addEventListener("mousemove", function (e) {
+          const rect = portraitTilt.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          portraitTilt.style.transform =
+            "rotateX(" + (-y * 9).toFixed(2) + "deg) rotateY(" + (x * 9).toFixed(2) + "deg) translateY(-4px)";
+        });
+        portraitTilt.addEventListener("mouseleave", function () {
+          portraitTilt.style.transform = "";
+        });
+      }
+
+      /* 7. Portrait Multi-Path Fallback Chain + Upload Persistence */
+      const heroImg = document.getElementById("hero-portrait-img");
+      const heroFallback = document.getElementById("hero-portrait-fallback");
+      const modalAvatar = document.getElementById("modal-avatar");
+      const uploadInput = document.getElementById("photo-upload-input");
+      const uploadBtn = document.getElementById("upload-photo-btn");
+      const fallbackUploadBtn = document.getElementById("fallback-upload-btn");
+      const resetPhotoBtn = document.getElementById("reset-photo-btn");
+      const PHOTO_KEY = "pt-portfolio-custom-photo";
+
+      const fallbackPaths = [
+        "assetsprofile.jpg.jpeg",
+        "profile.jpg",
+        "profile.jpeg",
+        "./assets/profile.jpg"
+      ];
+      let pathIdx = 0;
+
+      function syncModalAvatar(src, visible) {
+        if (visible && src) {
+          modalAvatar.src = src;
+          modalAvatar.classList.add("visible");
+        } else {
+          modalAvatar.classList.remove("visible");
+        }
+      }
+
+      function applyCustomPhoto(dataUrl) {
+        heroImg.onerror = null;
+        heroImg.onload = function () {
+          heroImg.style.display = "block";
+          heroFallback.classList.remove("visible");
+          resetPhotoBtn.classList.add("visible");
+          syncModalAvatar(dataUrl, true);
+        };
+        heroImg.src = dataUrl;
+      }
+
+      function startFallbackChain() {
+        pathIdx = 0;
+        resetPhotoBtn.classList.remove("visible");
+        heroImg.style.display = "block";
+        heroFallback.classList.remove("visible");
+
+        heroImg.onload = function () {
+          heroImg.style.display = "block";
+          heroFallback.classList.remove("visible");
+          syncModalAvatar(heroImg.src, true);
+        };
+
+        heroImg.onerror = function () {
+          pathIdx += 1;
+          if (pathIdx < fallbackPaths.length) {
+            heroImg.src = fallbackPaths[pathIdx];
+          } else {
+            heroImg.style.display = "none";
+            heroFallback.classList.add("visible");
+            syncModalAvatar("", false);
+          }
+        };
+
+        heroImg.src = fallbackPaths[0];
+      }
+
+      const storedPhoto = localStorage.getItem(PHOTO_KEY);
+      if (storedPhoto) {
+        applyCustomPhoto(storedPhoto);
+      } else {
+        startFallbackChain();
+      }
+
+      function triggerFilePicker() {
+        uploadInput.click();
+      }
+      uploadBtn.addEventListener("click", triggerFilePicker);
+      fallbackUploadBtn.addEventListener("click", triggerFilePicker);
+
+      uploadInput.addEventListener("change", function (e) {
+        const file = e.target.files && e.target.files[0];
+        if (!file || !file.type.startsWith("image/")) return;
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          const dataUrl = ev.target.result;
+          try { localStorage.setItem(PHOTO_KEY, dataUrl); } catch (err) {}
+          applyCustomPhoto(dataUrl);
+          showToast("Profile photo updated!");
+        };
+        reader.readAsDataURL(file);
+      });
+
+      resetPhotoBtn.addEventListener("click", function () {
+        localStorage.removeItem(PHOTO_KEY);
+        uploadInput.value = "";
+        startFallbackChain();
+        showToast("Reverted to default photo search");
+      });
+
+      /* 8. Project Category Filter with Smooth Pop-In */
+      const projectBtns = document.querySelectorAll("#project-filters .filter-btn");
+      const projectCards = document.querySelectorAll(".project-card");
+      projectBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const filter = btn.getAttribute("data-filter");
+          projectBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          projectCards.forEach(function (card) {
+            const cat = card.getAttribute("data-category");
+            const hide = filter !== "all" && cat !== filter;
+            card.classList.toggle("hidden-card", hide);
+            if (!hide) {
+              card.classList.remove("card-pop");
+              void card.offsetWidth;
+              card.classList.add("card-pop");
+            }
+          });
+        });
+      });
+
+      /* 9. Certification Issuer Filter with Smooth Pop-In */
+      const certBtns = document.querySelectorAll("#cert-filters .filter-btn");
+      const certCards = document.querySelectorAll(".cert-card");
+      certBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const issuer = btn.getAttribute("data-issuer");
+          certBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          certCards.forEach(function (card) {
+            const cardIssuer = card.getAttribute("data-issuer");
+            const hide = issuer !== "all" && cardIssuer !== issuer;
+            card.classList.toggle("hidden-card", hide);
+            if (!hide) {
+              card.classList.remove("card-pop");
+              void card.offsetWidth;
+              card.classList.add("card-pop");
+            }
+          });
+        });
+      });
+
+      /* 10. One-Click Copy Buttons (execCommand for reliable iframe support) */
+      document.querySelectorAll(".copy-btn[data-copy]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const val = btn.getAttribute("data-copy");
+          const temp = document.createElement("input");
+          temp.value = val;
+          document.body.appendChild(temp);
+          temp.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(temp);
+          showToast("Copied: " + val);
+        });
+      });
+
+      /* 11. Executive Resume Modal */
+      const modal = document.getElementById("resume-modal");
+      function openModal() { modal.classList.add("open"); }
+      function closeModal() { modal.classList.remove("open"); }
+
+      document.getElementById("open-resume-btn").addEventListener("click", openModal);
+      document.getElementById("nav-resume-btn").addEventListener("click", openModal);
+      document.getElementById("close-resume-btn").addEventListener("click", closeModal);
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) closeModal();
+      });
+
+      /* 12. Interactive Contact Form */
+      const form = document.getElementById("contact-form");
+      const confirmBox = document.getElementById("form-confirm");
+      const confirmText = document.getElementById("confirm-text");
+      const mailtoBtn = document.getElementById("mailto-btn");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("f-name").value.trim();
+        const email = document.getElementById("f-email").value.trim();
+        const subject = document.getElementById("f-subject").value.trim();
+        const msg = document.getElementById("f-message").value.trim();
+
+        mailtoBtn.href =
+          "mailto:padmanabhthakur72@gmail.com?subject=" +
+          encodeURIComponent("[Portfolio] " + subject + " — " + name) +
+          "&body=" +
+          encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\n" + msg);
+
+        confirmText.textContent = "Thank you, " + name + ". Your message regarding \"" + subject + "\" is ready to send.";
+        form.style.display = "none";
+        confirmBox.classList.add("visible");
+        showToast("Message prepared!");
+      });
+
+      document.getElementById("reset-form-btn").addEventListener("click", function () {
+        form.reset();
+        confirmBox.classList.remove("visible");
+        form.style.display = "block";
+      });
+
+      /* 13. Scroll-Reveal & Animated Metric Counters */
+      const revealEls = document.querySelectorAll(".reveal");
+      function animateCounter(el) {
+        if (el.dataset.animated) return;
+        el.dataset.animated = "1";
+        const target = parseInt(el.dataset.count, 10) || 0;
+        const suffix = el.dataset.suffix || "";
+        const duration = 900;
+        const start = performance.now();
+        function step(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      if ("IntersectionObserver" in window && !prefersReducedMotion) {
+        const io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in-view");
+              const counter = entry.target.querySelector(".metric-number[data-count]");
+              if (counter) animateCounter(counter);
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.14 });
+        revealEls.forEach(function (el) { io.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add("in-view"); });
+      }
+
+      /* 14. Book Cover Multi-Path Fallback Chain + Upload Persistence */
+      const bookImg = document.getElementById("book-cover-img");
+      const bookReplica = document.getElementById("book-cover-replica");
+      const bookUploadInput = document.getElementById("book-upload-input");
+      const uploadBookBtn = document.getElementById("upload-book-btn");
+      const resetBookBtn = document.getElementById("reset-book-btn");
+      const BOOK_KEY = "pt-portfolio-custom-book-cover";
+
+      const bookFallbackPaths = [
+        "Screenshot 2026-12-05 222018.jpg",
+        "book-cover.jpg",
+        "book-cover.jpeg",
+        "./assets/book-cover.jpg"
+      ];
+      let bookPathIdx = 0;
+
+      function applyCustomBookCover(dataUrl) {
+        bookImg.onerror = null;
+        bookImg.onload = function () {
+          bookImg.classList.add("visible");
+          bookReplica.classList.add("hidden-replica");
+          resetBookBtn.classList.add("visible");
+        };
+        bookImg.src = dataUrl;
+      }
+
+      function startBookFallbackChain() {
+        bookPathIdx = 0;
+        resetBookBtn.classList.remove("visible");
+        bookImg.classList.remove("visible");
+        bookReplica.classList.remove("hidden-replica");
+
+        bookImg.onload = function () {
+          bookImg.classList.add("visible");
+          bookReplica.classList.add("hidden-replica");
+        };
+
+        bookImg.onerror = function () {
+          bookPathIdx += 1;
+          if (bookPathIdx < bookFallbackPaths.length) {
+            bookImg.src = bookFallbackPaths[bookPathIdx];
+          } else {
+            bookImg.classList.remove("visible");
+            bookReplica.classList.remove("hidden-replica");
+          }
+        };
+
+        bookImg.src = bookFallbackPaths[0];
+      }
+
+      const storedBookCover = localStorage.getItem(BOOK_KEY);
+      if (storedBookCover) {
+        applyCustomBookCover(storedBookCover);
+      } else {
+        startBookFallbackChain();
+      }
+
+      uploadBookBtn.addEventListener("click", function () {
+        bookUploadInput.click();
+      });
+
+      bookUploadInput.addEventListener("change", function (e) {
+        const file = e.target.files && e.target.files[0];
+        if (!file || !file.type.startsWith("image/")) return;
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          const dataUrl = ev.target.result;
+          try { localStorage.setItem(BOOK_KEY, dataUrl); } catch (err) {}
+          applyCustomBookCover(dataUrl);
+          showToast("Book cover updated!");
+        };
+        reader.readAsDataURL(file);
+      });
+
+      resetBookBtn.addEventListener("click", function () {
+        localStorage.removeItem(BOOK_KEY);
+        bookUploadInput.value = "";
+        startBookFallbackChain();
+        showToast("Reverted to default book cover");
+      });
+    })();
+  </script>
+</body>
+</html>
